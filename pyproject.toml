@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "btc-smc-rl"
+version = "1.0.0"
+description = "BTC Smart Money Concepts RL Trading Bot — PPO + SMC indicators + MQL5 export"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "stable-baselines3>=2.3.0",
+    "gymnasium>=0.29.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "torch>=2.0.0",
+]
+
+[project.scripts]
+btc-train   = "src.btc_rl.cli:cmd_train"
+btc-backtest = "src.btc_rl.cli:cmd_backtest"
+btc-gen-mql5 = "src.btc_rl.cli:cmd_gen_mql5"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
