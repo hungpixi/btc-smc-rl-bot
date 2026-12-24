@@ -133,7 +133,7 @@ Phát hiện dấu vết Smart Money:
 ## 📚 Tham Khảo
 
 - [xauusd-ichimoku-rl-bot](https://github.com/hungpixi/xauusd-ichimoku-rl-bot) — Base architecture
-- [MoonDev DRL Bot](https://github.com/forbbiden403/tradingbot) — Window observation, 150+ features idea
+- [MoonDev DRL Bot](https://github.com/hungpixi) — Window observation, 150+ features idea
 - [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) — PPO implementation
 - Smart Money Concepts (ICT) — Trading methodology
 
